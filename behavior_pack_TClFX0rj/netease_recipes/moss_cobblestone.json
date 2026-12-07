@@ -1,0 +1,23 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcgddzh:craft_moss_cobblestone"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:mossy_cobblestone"
+      },
+      {
+        "item": "minecraft:stone"
+      }
+    ],
+    "result": {
+      "item": "emomcgddzh:moss_cobblestone",
+      "count": 8
+    }
+  }
+}

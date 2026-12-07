@@ -1,0 +1,126 @@
+{
+  "resource_pack_name": "vanilla",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "emomcgddzh:floor_limestone_ash": {
+      "textures": "textures/blocks/emomcgddzh/limestone_ash"
+    },
+    "emomcgddzh:floor_basalt_grid": {
+      "textures": "textures/blocks/emomcgddzh/basalt_grid"
+    },
+    "emomcgddzh:floor_slate_flagstone": {
+      "textures": "textures/blocks/emomcgddzh/slate_flagstone"
+    },
+    "emomcgddzh:floor_pink_granite": {
+      "textures": "textures/blocks/emomcgddzh/pink_granite"
+    },
+    "emomcgddzh:floor_sandstone_herringbone": {
+      "textures": "textures/blocks/emomcgddzh/sandstone_herringbone"
+    },
+    "emomcgddzh:floor_marble_octagon": {
+      "textures": "textures/blocks/emomcgddzh/marble_octagon"
+    },
+    "emomcgddzh:floor_river_pebble": {
+      "textures": "textures/blocks/emomcgddzh/river_pebble"
+    },
+    "emomcgddzh:floor_moss_cobblestone": {
+      "textures": "textures/blocks/emomcgddzh/moss_cobblestone"
+    },
+    "emomcgddzh:floor_blue_porcelain": {
+      "textures": "textures/blocks/emomcgddzh/blue_porcelain"
+    },
+    "emomcgddzh:floor_emerald_zellige": {
+      "textures": "textures/blocks/emomcgddzh/emerald_zellige"
+    },
+    "emomcgddzh:floor_terracotta_hex": {
+      "textures": "textures/blocks/emomcgddzh/terracotta_hex"
+    },
+    "emomcgddzh:floor_black_white_check": {
+      "textures": "textures/blocks/emomcgddzh/black_white_check"
+    },
+    "emomcgddzh:floor_warm_terrazzo": {
+      "textures": "textures/blocks/emomcgddzh/warm_terrazzo"
+    },
+    "emomcgddzh:floor_moroccan_star": {
+      "textures": "textures/blocks/emomcgddzh/moroccan_star"
+    },
+    "emomcgddzh:floor_deco_fan": {
+      "textures": "textures/blocks/emomcgddzh/deco_fan"
+    },
+    "emomcgddzh:floor_pink_basket_mosaic": {
+      "textures": "textures/blocks/emomcgddzh/pink_basket_mosaic"
+    },
+    "emomcgddzh:floor_oak_longboard": {
+      "textures": "textures/blocks/emomcgddzh/oak_longboard"
+    },
+    "emomcgddzh:floor_walnut_herringbone": {
+      "textures": "textures/blocks/emomcgddzh/walnut_herringbone"
+    },
+    "emomcgddzh:floor_bamboo_weave": {
+      "textures": "textures/blocks/emomcgddzh/bamboo_weave"
+    },
+    "emomcgddzh:floor_charred_wood": {
+      "textures": "textures/blocks/emomcgddzh/charred_wood"
+    },
+    "emomcgddzh:floor_ship_deck": {
+      "textures": "textures/blocks/emomcgddzh/ship_deck"
+    },
+    "emomcgddzh:floor_cork_mosaic": {
+      "textures": "textures/blocks/emomcgddzh/cork_mosaic"
+    },
+    "emomcgddzh:floor_end_grain_blocks": {
+      "textures": "textures/blocks/emomcgddzh/end_grain_blocks"
+    },
+    "emomcgddzh:floor_versailles_parquet": {
+      "textures": "textures/blocks/emomcgddzh/versailles_parquet"
+    },
+    "emomcgddzh:floor_steel_diamond": {
+      "textures": "textures/blocks/emomcgddzh/steel_diamond"
+    },
+    "emomcgddzh:floor_brass_riveted": {
+      "textures": "textures/blocks/emomcgddzh/brass_riveted"
+    },
+    "emomcgddzh:floor_rubber_coin": {
+      "textures": "textures/blocks/emomcgddzh/rubber_coin"
+    },
+    "emomcgddzh:floor_hazard_stripe": {
+      "textures": "textures/blocks/emomcgddzh/hazard_stripe"
+    },
+    "emomcgddzh:floor_drain_grate": {
+      "textures": "textures/blocks/emomcgddzh/drain_grate"
+    },
+    "emomcgddzh:floor_copper_verdigris": {
+      "textures": "textures/blocks/emomcgddzh/copper_verdigris"
+    },
+    "emomcgddzh:floor_concrete_marked": {
+      "textures": "textures/blocks/emomcgddzh/concrete_marked"
+    },
+    "emomcgddzh:floor_scifi_panel": {
+      "textures": "textures/blocks/emomcgddzh/scifi_panel"
+    },
+    "emomcgddzh:floor_amethyst_inlay": {
+      "textures": "textures/blocks/emomcgddzh/amethyst_inlay"
+    },
+    "emomcgddzh:floor_runic_cyan": {
+      "textures": "textures/blocks/emomcgddzh/runic_cyan"
+    },
+    "emomcgddzh:floor_obsidian_magma": {
+      "textures": "textures/blocks/emomcgddzh/obsidian_magma"
+    },
+    "emomcgddzh:floor_frost_ice": {
+      "textures": "textures/blocks/emomcgddzh/frost_ice"
+    },
+    "emomcgddzh:floor_lotus_jade": {
+      "textures": "textures/blocks/emomcgddzh/lotus_jade"
+    },
+    "emomcgddzh:floor_moonstone_compass": {
+      "textures": "textures/blocks/emomcgddzh/moonstone_compass"
+    },
+    "emomcgddzh:floor_amber_fossil": {
+      "textures": "textures/blocks/emomcgddzh/amber_fossil"
+    },
+    "emomcgddzh:floor_coral_mosaic": {
+      "textures": "textures/blocks/emomcgddzh/coral_mosaic"
+    }
+  }
+}

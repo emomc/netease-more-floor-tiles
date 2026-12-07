@@ -1,0 +1,74 @@
+{
+  "groups": [
+    {
+      "group_name": "itemGroup.name.emomcgddzh.stone",
+      "icon": "emomcgddzh:limestone_ash",
+      "list": [
+        "emomcgddzh:limestone_ash",
+        "emomcgddzh:basalt_grid",
+        "emomcgddzh:slate_flagstone",
+        "emomcgddzh:pink_granite",
+        "emomcgddzh:sandstone_herringbone",
+        "emomcgddzh:marble_octagon",
+        "emomcgddzh:river_pebble",
+        "emomcgddzh:moss_cobblestone"
+      ]
+    },
+    {
+      "group_name": "itemGroup.name.emomcgddzh.ceramic",
+      "icon": "emomcgddzh:blue_porcelain",
+      "list": [
+        "emomcgddzh:blue_porcelain",
+        "emomcgddzh:emerald_zellige",
+        "emomcgddzh:terracotta_hex",
+        "emomcgddzh:black_white_check",
+        "emomcgddzh:warm_terrazzo",
+        "emomcgddzh:moroccan_star",
+        "emomcgddzh:deco_fan",
+        "emomcgddzh:pink_basket_mosaic"
+      ]
+    },
+    {
+      "group_name": "itemGroup.name.emomcgddzh.wood",
+      "icon": "emomcgddzh:oak_longboard",
+      "list": [
+        "emomcgddzh:oak_longboard",
+        "emomcgddzh:walnut_herringbone",
+        "emomcgddzh:bamboo_weave",
+        "emomcgddzh:charred_wood",
+        "emomcgddzh:ship_deck",
+        "emomcgddzh:cork_mosaic",
+        "emomcgddzh:end_grain_blocks",
+        "emomcgddzh:versailles_parquet"
+      ]
+    },
+    {
+      "group_name": "itemGroup.name.emomcgddzh.industrial",
+      "icon": "emomcgddzh:steel_diamond",
+      "list": [
+        "emomcgddzh:steel_diamond",
+        "emomcgddzh:brass_riveted",
+        "emomcgddzh:rubber_coin",
+        "emomcgddzh:hazard_stripe",
+        "emomcgddzh:drain_grate",
+        "emomcgddzh:copper_verdigris",
+        "emomcgddzh:concrete_marked",
+        "emomcgddzh:scifi_panel"
+      ]
+    },
+    {
+      "group_name": "itemGroup.name.emomcgddzh.fantasy",
+      "icon": "emomcgddzh:amethyst_inlay",
+      "list": [
+        "emomcgddzh:amethyst_inlay",
+        "emomcgddzh:runic_cyan",
+        "emomcgddzh:obsidian_magma",
+        "emomcgddzh:frost_ice",
+        "emomcgddzh:lotus_jade",
+        "emomcgddzh:moonstone_compass",
+        "emomcgddzh:amber_fossil",
+        "emomcgddzh:coral_mosaic"
+      ]
+    }
+  ]
+}

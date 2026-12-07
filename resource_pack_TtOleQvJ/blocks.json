@@ -1,0 +1,167 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "emomcgddzh:limestone_ash": {
+    "netease_model": "emomcgddzh:floor_limestone_ash",
+    "sound": "stone"
+  },
+  "emomcgddzh:basalt_grid": {
+    "netease_model": "emomcgddzh:floor_basalt_grid",
+    "sound": "stone"
+  },
+  "emomcgddzh:slate_flagstone": {
+    "netease_model": "emomcgddzh:floor_slate_flagstone",
+    "sound": "stone"
+  },
+  "emomcgddzh:pink_granite": {
+    "netease_model": "emomcgddzh:floor_pink_granite",
+    "sound": "stone"
+  },
+  "emomcgddzh:sandstone_herringbone": {
+    "netease_model": "emomcgddzh:floor_sandstone_herringbone",
+    "sound": "stone"
+  },
+  "emomcgddzh:marble_octagon": {
+    "netease_model": "emomcgddzh:floor_marble_octagon",
+    "sound": "stone"
+  },
+  "emomcgddzh:river_pebble": {
+    "netease_model": "emomcgddzh:floor_river_pebble",
+    "sound": "stone"
+  },
+  "emomcgddzh:moss_cobblestone": {
+    "netease_model": "emomcgddzh:floor_moss_cobblestone",
+    "sound": "stone"
+  },
+  "emomcgddzh:blue_porcelain": {
+    "netease_model": "emomcgddzh:floor_blue_porcelain",
+    "sound": "stone"
+  },
+  "emomcgddzh:emerald_zellige": {
+    "netease_model": "emomcgddzh:floor_emerald_zellige",
+    "sound": "stone"
+  },
+  "emomcgddzh:terracotta_hex": {
+    "netease_model": "emomcgddzh:floor_terracotta_hex",
+    "sound": "stone"
+  },
+  "emomcgddzh:black_white_check": {
+    "netease_model": "emomcgddzh:floor_black_white_check",
+    "sound": "stone"
+  },
+  "emomcgddzh:warm_terrazzo": {
+    "netease_model": "emomcgddzh:floor_warm_terrazzo",
+    "sound": "stone"
+  },
+  "emomcgddzh:moroccan_star": {
+    "netease_model": "emomcgddzh:floor_moroccan_star",
+    "sound": "stone"
+  },
+  "emomcgddzh:deco_fan": {
+    "netease_model": "emomcgddzh:floor_deco_fan",
+    "sound": "stone"
+  },
+  "emomcgddzh:pink_basket_mosaic": {
+    "netease_model": "emomcgddzh:floor_pink_basket_mosaic",
+    "sound": "stone"
+  },
+  "emomcgddzh:oak_longboard": {
+    "netease_model": "emomcgddzh:floor_oak_longboard",
+    "sound": "wood"
+  },
+  "emomcgddzh:walnut_herringbone": {
+    "netease_model": "emomcgddzh:floor_walnut_herringbone",
+    "sound": "wood"
+  },
+  "emomcgddzh:bamboo_weave": {
+    "netease_model": "emomcgddzh:floor_bamboo_weave",
+    "sound": "wood"
+  },
+  "emomcgddzh:charred_wood": {
+    "netease_model": "emomcgddzh:floor_charred_wood",
+    "sound": "wood"
+  },
+  "emomcgddzh:ship_deck": {
+    "netease_model": "emomcgddzh:floor_ship_deck",
+    "sound": "wood"
+  },
+  "emomcgddzh:cork_mosaic": {
+    "netease_model": "emomcgddzh:floor_cork_mosaic",
+    "sound": "wood"
+  },
+  "emomcgddzh:end_grain_blocks": {
+    "netease_model": "emomcgddzh:floor_end_grain_blocks",
+    "sound": "wood"
+  },
+  "emomcgddzh:versailles_parquet": {
+    "netease_model": "emomcgddzh:floor_versailles_parquet",
+    "sound": "wood"
+  },
+  "emomcgddzh:steel_diamond": {
+    "netease_model": "emomcgddzh:floor_steel_diamond",
+    "sound": "metal"
+  },
+  "emomcgddzh:brass_riveted": {
+    "netease_model": "emomcgddzh:floor_brass_riveted",
+    "sound": "metal"
+  },
+  "emomcgddzh:rubber_coin": {
+    "netease_model": "emomcgddzh:floor_rubber_coin",
+    "sound": "metal"
+  },
+  "emomcgddzh:hazard_stripe": {
+    "netease_model": "emomcgddzh:floor_hazard_stripe",
+    "sound": "metal"
+  },
+  "emomcgddzh:drain_grate": {
+    "netease_model": "emomcgddzh:floor_drain_grate",
+    "sound": "metal"
+  },
+  "emomcgddzh:copper_verdigris": {
+    "netease_model": "emomcgddzh:floor_copper_verdigris",
+    "sound": "metal"
+  },
+  "emomcgddzh:concrete_marked": {
+    "netease_model": "emomcgddzh:floor_concrete_marked",
+    "sound": "metal"
+  },
+  "emomcgddzh:scifi_panel": {
+    "netease_model": "emomcgddzh:floor_scifi_panel",
+    "sound": "metal"
+  },
+  "emomcgddzh:amethyst_inlay": {
+    "netease_model": "emomcgddzh:floor_amethyst_inlay",
+    "sound": "stone"
+  },
+  "emomcgddzh:runic_cyan": {
+    "netease_model": "emomcgddzh:floor_runic_cyan",
+    "sound": "stone"
+  },
+  "emomcgddzh:obsidian_magma": {
+    "netease_model": "emomcgddzh:floor_obsidian_magma",
+    "sound": "stone"
+  },
+  "emomcgddzh:frost_ice": {
+    "netease_model": "emomcgddzh:floor_frost_ice",
+    "sound": "stone"
+  },
+  "emomcgddzh:lotus_jade": {
+    "netease_model": "emomcgddzh:floor_lotus_jade",
+    "sound": "stone"
+  },
+  "emomcgddzh:moonstone_compass": {
+    "netease_model": "emomcgddzh:floor_moonstone_compass",
+    "sound": "stone"
+  },
+  "emomcgddzh:amber_fossil": {
+    "netease_model": "emomcgddzh:floor_amber_fossil",
+    "sound": "stone"
+  },
+  "emomcgddzh:coral_mosaic": {
+    "netease_model": "emomcgddzh:floor_coral_mosaic",
+    "sound": "stone"
+  }
+}

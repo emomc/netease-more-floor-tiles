@@ -1,0 +1,57 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "emomcgddzh:black_white_check",
+      "register_to_creative_menu": true,
+      "category": "Construction"
+    },
+    "components": {
+      "minecraft:block_light_absorption": {
+        "value": 0
+      },
+      "minecraft:destroy_time": {
+        "value": 1.0
+      },
+      "minecraft:explosion_resistance": {
+        "value": 3
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/blocks/black_white_check.json"
+      },
+      "netease:aabb": {
+        "collision": {
+          "min": [
+            0,
+            0,
+            0
+          ],
+          "max": [
+            1,
+            0.125,
+            1
+          ]
+        },
+        "clip": {
+          "min": [
+            0,
+            0,
+            0
+          ],
+          "max": [
+            1,
+            0.125,
+            1
+          ]
+        }
+      },
+      "netease:solid": {
+        "value": false
+      },
+      "netease:tier": {
+        "digger": "pickaxe",
+        "destroy_special": false
+      }
+    }
+  }
+}

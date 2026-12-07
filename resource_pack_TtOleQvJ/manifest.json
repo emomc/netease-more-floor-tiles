@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "提供 40 款地砖的模型、贴图和名称。",
+    "min_engine_version": [
+      1,
+      18,
+      0
+    ],
+    "name": "更多地砖 - 资源包",
+    "uuid": "abe3b735-0e26-4d33-ad63-874dde09ded7",
+    "version": [
+      0,
+      0,
+      1
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "1756ff20-809d-4484-9812-6af5e9bdb11e",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

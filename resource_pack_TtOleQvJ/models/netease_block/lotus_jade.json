@@ -1,0 +1,103 @@
+{
+  "format_version": "1.13.0",
+  "netease:block_geometry": {
+    "description": {
+      "identifier": "emomcgddzh:floor_lotus_jade",
+      "textures": [
+        "emomcgddzh:floor_lotus_jade"
+      ],
+      "textures_descriptions": [
+        {
+          "width": 64,
+          "length": 64
+        }
+      ]
+    },
+    "bones": [
+      {
+        "name": "tile",
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -16,
+              0,
+              0
+            ],
+            "size": [
+              16,
+              2,
+              16
+            ],
+            "uv": {
+              "north": {
+                "uv": [
+                  0,
+                  57
+                ],
+                "uv_size": [
+                  56,
+                  7
+                ]
+              },
+              "east": {
+                "uv": [
+                  0,
+                  57
+                ],
+                "uv_size": [
+                  56,
+                  7
+                ]
+              },
+              "south": {
+                "uv": [
+                  0,
+                  57
+                ],
+                "uv_size": [
+                  56,
+                  7
+                ]
+              },
+              "west": {
+                "uv": [
+                  0,
+                  57
+                ],
+                "uv_size": [
+                  56,
+                  7
+                ]
+              },
+              "up": {
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  56,
+                  56
+                ]
+              },
+              "down": {
+                "uv": [
+                  0,
+                  56
+                ],
+                "uv_size": [
+                  56,
+                  -56
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

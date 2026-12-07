@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "添加 40 款可放置、可合成的建筑地砖。",
+    "min_engine_version": [
+      1,
+      18,
+      0
+    ],
+    "name": "更多地砖 - 行为包",
+    "uuid": "56c7b9e6-0a47-4b4d-b272-00ec32e5926d",
+    "version": [
+      0,
+      0,
+      1
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "7f21278b-5b1d-4054-a35a-694b77db37e4",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "abe3b735-0e26-4d33-ad63-874dde09ded7",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

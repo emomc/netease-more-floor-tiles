@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcgddzh:obsidian_magma",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
